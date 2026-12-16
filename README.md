@@ -6,7 +6,7 @@
 - 📐 Familiar with Autocad and Onshape for simple *2D* and *3D* design
 - 🖨️ I know how to use 3D printing and regularly use my *P1S bambulab*
 
-<!--
+
 <div align="center">
   <table>
     <tr>
@@ -22,7 +22,7 @@
     </tr>
   </table>
 </div>
--->
+
 
 
 ## ⚒️ **skills**: 
@@ -35,11 +35,6 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=vscode,visualstudio,github,git,ps,windows,autocad">
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/bambu-lab.svg" width="48" height="48" alt="Bambu Lab">
-</p>
-
-<h3 align="center">📖 Currently Learning</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,cs,unity,linux">
 </p>
 
 ## 🚀 Projects
